@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Портфолио — Алексей Петров, веб-разработчик</title>
+    <meta name="description" content="Портфолио веб-разработчика Алексея Петрова: адаптивные сайты на HTML, CSS и JavaScript.">
+    <meta name="keywords" content="портфолио, веб-разработчик, HTML, CSS, JavaScript, адаптивная вёрстка">
+    <meta property="og:title" content="Портфолио — Алексей Петров">
+    <meta property="og:description" content="Адаптивные сайты на HTML, CSS и JavaScript.">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header__inner">
+            <a class="logo" href="#top">AP.dev</a>
+            <nav class="nav" aria-label="Главное меню">
+                <a href="#about">Обо мне</a>
+                <a href="#projects">Проекты</a>
+                <a href="#contact">Контакты</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="top">
+        <section class="hero">
+            <div class="container">
+                <h1>Создаю адаптивные сайты</h1>
+                <p>Веб-разработчик. Работаю с HTML, CSS, JavaScript и современными сборщиками.</p>
+                <button class="btn" id="openModal" type="button">Связаться</button>
+            </div>
+        </section>
+
+        <section class="container section" id="about">
+            <h2>Обо мне</h2>
+            <p>Я учусь веб-разработке и делаю учебные и творческие проекты: от таблиц и адаптивной вёрстки до сайтов на Bootstrap и Tailwind CSS.</p>
+        </section>
+
+        <section class="container section" id="projects">
+            <h2>Проекты</h2>
+            <div class="grid">
+                <article class="card">
+                    <img src="images/project1.webp" alt="Синяя абстрактная обложка проекта «Расписание»" width="800" height="500" loading="lazy">
+                    <h3>Расписание занятий</h3>
+                    <p>Таблица с объединением ячеек через colspan и rowspan.</p>
+                </article>
+                <article class="card">
+                    <img src="images/project2.webp" alt="Зелёная абстрактная обложка проекта «Интернет-магазин»" width="800" height="500" loading="lazy">
+                    <h3>Интернет-магазин</h3>
+                    <p>Адаптивная страница на Bootstrap с карточками товаров.</p>
+                </article>
+                <article class="card">
+                    <img src="images/project3.webp" alt="Оранжевая абстрактная обложка проекта «Профиль»" width="800" height="500" loading="lazy">
+                    <h3>Профиль разработчика</h3>
+                    <p>Страница на Tailwind CSS с Flexbox и Grid.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="container section" id="contact">
+            <h2>Контакты</h2>
+            <p>Почта: <a href="mailto:example@mail.ru">example@mail.ru</a></p>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">&copy; <span id="year">2026</span> Алексей Петров</div>
+    </footer>
+
+    <dialog id="modal">
+        <h2>Связаться со мной</h2>
+        <p>Напишите на <a href="mailto:example@mail.ru">example@mail.ru</a> — отвечу в течение дня.</p>
+        <button class="btn" id="closeModal" type="button">Закрыть</button>
+    </dialog>
+
+    <script src="script.js"></script>
+</body>
+</html>
